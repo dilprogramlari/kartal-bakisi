@@ -530,6 +530,10 @@ function ayarlar() {
     } }),
     el('button', { class: 'btn ikincil', text: '⬆ Yedekten geri yükle', onclick: function () { dosya.click(); } }), dosya]));
 
+  e.appendChild(el('div', { class: 'kart' }, [el('h3', { text: '✉️ Bize Yazın', style: 'margin-top:0' }),
+    el('p', { class: 'soluk', text: 'Bir hata gördün mü, bir önerin mi var? Bize yaz; cevap almak istersen e-posta adresini bırakabilirsin (önce ailene danış). (İnternet bağlantısı gerekir.)' }),
+    el('a', { class: 'btn', style: 'text-decoration:none', href: 'https://docs.google.com/forms/d/e/1FAIpQLSeKX5NBeBaiudzAsx7XNRmrNlDMBv82fJ-GYELKQKSLqEJMTQ/viewform?usp=pp_url&entry.929041082=' + encodeURIComponent('Kartal Bakışı – Hızlı Okuma'), target: '_blank', rel: 'noopener', text: '✉️ Bize Yazın' })]));
+
   e.appendChild(el('div', { class: 'kart' }, [el('h3', { text: 'Tehlikeli bölge', style: 'margin-top:0;color:var(--kotu)' }),
     el('button', { class: 'btn ikincil', text: '↺ Programı baştan başlat', onclick: function () {
       onayla('Program sıfırlansın mı?', 'Bütün kayıtların, rozetlerin ve kelime defterin silinir; başlangıç testinden yeniden başlarsın. Bu geri alınamaz. İstersen önce yedek al.', function () {
